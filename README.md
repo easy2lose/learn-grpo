@@ -21,10 +21,6 @@
 | 07 | `g07_tiny_train_grpo.py` | `g07_tiny_train_grpo.md` | 一个接近 `train_grpo.py` 的微型完整训练循环 |
 | 08 | `g08_full_train_grpo.py` | `g08_full_train_grpo.md` | 按当前教程风格完整复现 `train_grpo.py` 的训练流程 |
 
-## 这套教程和 `minimind/trainer/train_grpo.py` 的关系
-
-这套教程不是照抄原文件，而是把原文件拆成了学生更容易吸收的八步：
-
 1. 先理解数据集到底长什么样。
 2. 再理解“同一个 prompt 为什么要生成多条回复”。
 3. 再理解“奖励从哪里来”。
@@ -36,17 +32,11 @@
 
 ## 依赖
 
-建议直接沿用 `minimind` 环境：
-
 ```bash
-pip install -r minimind/requirements.txt
+pip install -r requirements.txt
 ```
 
 如果只想跑本教程的最小依赖：
-
-```bash
-pip install torch transformers datasets
-```
 
 ## 运行方式
 
